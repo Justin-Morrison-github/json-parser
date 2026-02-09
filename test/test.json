@@ -1,0 +1,8 @@
+{
+    "bool": false,
+    "string": "value",
+    "num": 1234,
+    "object": {
+        "nested_key": "nested_value"
+    }
+}
